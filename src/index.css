@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fintech-green: #00B27A;
+  --color-fintech-green-hover: #009968;
+  --color-fintech-green-light: #E6F7F1;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #F8F9FA;
+  color: #1A1A1A;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes slow-pulse-gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient-bg {
+  background: linear-gradient(-45deg, #ccfbf1, #d1fae5, #e6f7f1, #f8f9fa);
+  background-size: 400% 400%;
+  animation: slow-pulse-gradient 12s ease infinite;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.glass-dark {
+  background: rgba(0, 178, 122, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
