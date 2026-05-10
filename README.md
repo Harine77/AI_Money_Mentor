@@ -1,4 +1,4 @@
-# 💰 AI Money Mentor
+# AI Money Mentor
 
 A financial advisory app built for Indian investors. Get a clear picture of your financial health, plan your path to early retirement, and figure out which tax regime actually saves you more money.
 
@@ -6,13 +6,13 @@ A financial advisory app built for Indian investors. Get a clear picture of your
 
 ## What it does
 
-### 🏥 Money Health Score Quiz
+### Money Health Score Quiz
 12 questions across 6 dimensions — emergency fund, insurance, investments, debt, tax efficiency, and retirement readiness. Each dimension is scored 0–100, rolled into an overall grade (A/B/C/D). AI then breaks down exactly where you're strong, where you're exposed, and what to fix first. Not generic advice — specific to your numbers.
 
-### 🎯 FIRE Planner
+### FIRE Planner
 You tell it your current age, target retirement age, income, expenses, and existing investments. It tells you the exact corpus you need, how much to SIP every month to get there, how to split your portfolio across equity/debt/gold, and a phase-wise timeline from now until retirement. Also flags insurance gaps and tax moves you should be making along the way.
 
-### 💵 Tax Wizard
+### Tax Wizard
 Feed in your full salary structure — basic, HRA, rent paid, EPF, PPF, ELSS, NPS, home loan interest, medical premiums. It calculates your tax liability under both Old and New regimes, shows you the breakdown side by side, and tells you which one saves more and by exactly how much. No guesswork.
 
 ---
