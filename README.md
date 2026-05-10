@@ -1,604 +1,84 @@
 # 💰 AI Money Mentor
 
-[![React](https://img.shields.io/badge/React-19.2.4-blue)](https://react.dev)
-[![Vite](https://img.shields.io/badge/Vite-8.0.1-purple)](https://vitejs.dev)
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active-success)](README.md)
-
-**AI Money Mentor** is an intelligent financial advisory platform designed to help Indian investors achieve financial independence through AI-powered analysis and strategic planning. Get personalized insights on your financial health, optimize your tax strategy, and plan your path to financial freedom—all in one place.
+A financial advisory app built for Indian investors. Get a clear picture of your financial health, plan your path to early retirement, and figure out which tax regime actually saves you more money.
 
 ---
 
-## 📋 Table of Contents
+## What it does
 
-- [✨ Features](#-features)
-- [🎯 Use Cases](#-use-cases)
-- [🏗️ Project Architecture](#-project-architecture)
-- [🛠️ Technology Stack](#-technology-stack)
-- [📦 Installation & Setup](#-installation--setup)
-- [🚀 Getting Started](#-getting-started)
-- [📂 Project Structure](#-project-structure)
-- [🔌 API Integration](#-api-integration)
-- [📖 Feature Details](#-feature-details)
-- [🎨 UI/UX Components](#-uiux-components)
-- [⚙️ Configuration](#-configuration)
-- [🤝 Contributing](#-contributing)
-- [📄 License](#-license)
+### 🏥 Money Health Score Quiz
+12 questions across 6 dimensions — emergency fund, insurance, investments, debt, tax efficiency, and retirement readiness. Each dimension is scored 0–100, rolled into an overall grade (A/B/C/D). AI then breaks down exactly where you're strong, where you're exposed, and what to fix first. Not generic advice — specific to your numbers.
+
+### 🎯 FIRE Planner
+You tell it your current age, target retirement age, income, expenses, and existing investments. It tells you the exact corpus you need, how much to SIP every month to get there, how to split your portfolio across equity/debt/gold, and a phase-wise timeline from now until retirement. Also flags insurance gaps and tax moves you should be making along the way.
+
+### 💵 Tax Wizard
+Feed in your full salary structure — basic, HRA, rent paid, EPF, PPF, ELSS, NPS, home loan interest, medical premiums. It calculates your tax liability under both Old and New regimes, shows you the breakdown side by side, and tells you which one saves more and by exactly how much. No guesswork.
 
 ---
 
-## ✨ Features
-
-### 🏥 **Money Health Score Quiz**
-A comprehensive 12-question financial assessment that evaluates your financial well-being across 6 critical dimensions:
-- **Emergency Preparedness** - Do you have adequate liquid savings?
-- **Insurance Coverage** - Are you adequately protected?
-- **Investment Diversification** - Is your portfolio balanced?
-- **Debt Health** - Are your liabilities manageable?
-- **Tax Efficiency** - Are you optimizing tax benefits?
-- **Retirement Readiness** - Are you on track for retirement?
-
-**AI-Powered Scoring**: Each dimension receives a score (0-100), generating an overall financial grade (A/B/C/D) with personalized, actionable recommendations powered by GPT-4.
-
-### 🎯 **FIRE Planner (Financial Independence, Retire Early)**
-Plan your path to financial independence with precision:
-- Input your current age, target retirement age, monthly income/expenses, and life goals
-- Get AI-generated detailed roadmap with month-by-month and year-by-year projections
-- Calculate required FIRE corpus, monthly SIP amounts, and optimal asset allocation
-- Identify insurance gaps and tax-saving strategies specific to your situation
-- Visual dashboard with phase-based planning timeline
-
-### 💵 **Tax Wizard (2025-26 FY)**
-Optimize your tax strategy with intelligent regime comparison:
-- Compare Old Tax Regime vs New Tax Regime side-by-side
-- Analyze salary components, HRA calculations, rent deductions
-- Account for investment deductions (EPF, PPF, ELSS, LIC, NPS)
-- Calculate home loan interest and medical premium deductions
-- Get precise tax liability calculations under both regimes
-- Receive AI-powered recommendations to minimize tax burden
-
-### 🎨 **Modern, Animated UI**
-- Smooth page transitions with Framer Motion
-- Progress tracking for multi-step forms
-- Responsive design for all devices
-- Beautiful radar charts for financial metrics visualization
-- Glass morphism effects and gradient backgrounds
-
----
-
-## 🎯 Use Cases
+## Use Cases
 
 | Use Case | Who | What They Get |
 |----------|-----|----------------|
-| **Financial Health Check** | All Users | Comprehensive financial assessment + AI recommendations |
-| **Tax Planning** | Salaried Professionals | Optimized tax regime selection + deduction strategies |
-| **Retirement Planning** | Career-focused Individuals | Detailed FIRE roadmap + corpus requirements |
-| **Investment Strategy** | Investors | Portfolio diversification insights + rebalancing tips |
-| **Insurance Gap Analysis** | Families | Coverage recommendations based on life stage |
+| Financial Health Check | All Users | Comprehensive assessment + AI recommendations |
+| Tax Planning | Salaried Professionals | Optimized regime selection + deduction strategies |
+| Retirement Planning | Career-focused Individuals | Detailed FIRE roadmap + corpus requirements |
+| Investment Strategy | Investors | Portfolio diversification insights + rebalancing tips |
+| Insurance Gap Analysis | Families | Coverage recommendations based on life stage |
 
 ---
 
-## 🏗️ Project Architecture
+## Tech Stack
 
-```
-┌─────────────────────────────────────────┐
-│         React + Vite Frontend            │
-├─────────────────────────────────────────┤
-│  Landing Page → Quiz → Results          │
-│  ├─ Health Assessment                   │
-│  ├─ FIRE Planning                       │
-│  └─ Tax Optimization                    │
-├─────────────────────────────────────────┤
-│     OpenRouter.ai (OpenAI GPT-4)        │
-│  ├─ Financial Analysis                  │
-│  ├─ FIRE Calculation                    │
-│  └─ Tax Comparison                      │
-├─────────────────────────────────────────┤
-│  Tailwind CSS + Framer Motion + Recharts│
-│          (UI/UX Layer)                  │
-└─────────────────────────────────────────┘
-```
+- **React + Vite** — frontend
+- **Tailwind CSS + Framer Motion** — styling and animations
+- **Recharts** — radar charts and visualizations
+- **OpenRouter.ai (GPT-4o Mini)** — AI analysis
 
 ---
 
-## 🛠️ Technology Stack
+## Setup
 
-### **Frontend Framework**
-- **React 19.2.4** - Modern, component-based UI library with hooks
-- **Vite 8.0.1** - Lightning-fast build tool with instant HMR
-- **React Router DOM 7.13.2** - Client-side routing for seamless navigation
-
-### **Styling & UI**
-- **Tailwind CSS 4.2.2** - Utility-first CSS framework
-- **Tailwind Vite Plugin 4.2.2** - Seamless Tailwind integration with Vite
-- **Framer Motion 12.38.0** - Advanced animations and transitions
-- **Lucide React 1.7.0** - Beautiful, consistent icon library
-
-### **Data Visualization**
-- **Recharts 3.8.1** - React-based charting library for radar charts and metrics
-
-### **AI & API**
-- **OpenAI SDK 6.33.0** - Official OpenAI API client
-- **OpenRouter.ai** - CORS-friendly proxy for browser-based API calls
-
-### **Utilities**
-- **clsx 2.1.1** - Conditional className merging
-- **tailwind-merge 3.5.0** - Intelligent Tailwind CSS class conflict resolution
-
-### **Development**
-- **ESLint 9.39.4** - Code quality and linting
-- **TypeScript Support** - Full TS type definitions available
-
----
-
-## 📦 Installation & Setup
-
-### **Prerequisites**
-- Node.js 18+ and npm/yarn
-- OpenRouter API Key (get one free at [openrouter.ai](https://openrouter.ai))
-
-### **Step 1: Clone Repository**
 ```bash
 git clone https://github.com/Harine77/AI_Money_Mentor.git
 cd AI_Money_Mentor
-```
-
-### **Step 2: Install Dependencies**
-```bash
 npm install
 ```
 
-### **Step 3: Setup Environment Variables**
-Create a `.env.local` file in the root directory:
+Create a `.env.local` file:
 ```env
-VITE_OPENAI_API_KEY=your_openrouter_api_key_here
+VITE_OPENAI_API_KEY=your_openrouter_api_key
 VITE_API_URL=https://openrouter.ai/api/v1
 ```
 
-### **Step 4: Start Development Server**
 ```bash
-npm run dev
+npm run dev       # development
+npm run build     # production build
 ```
 
-The app will be available at `http://localhost:5173`
-
-### **Step 5: Build for Production**
-```bash
-npm run build
-npm run preview  # Test production build locally
-```
 
 ---
 
-## 🚀 Getting Started
-
-### **Quick Tour**
-
-1. **Landing Page** (`/`)
-   - Overview of features and value proposition
-   - Quick access buttons to all three main tools
-
-2. **Money Health Quiz** (`/quiz` → `/results`)
-   - 12 interactive questions across 6 dimensions
-   - AI-powered scoring with detailed analysis
-   - Personalized recommendations based on your scores
-
-3. **FIRE Planner** (`/fire-planner` → `/fire-results`)
-   - Detailed form for retirement planning inputs
-   - Month-by-month and year-by-year roadmap
-   - Asset allocation strategy and SIP calculations
-
-4. **Tax Wizard** (`/tax-wizard` → `/tax-results`)
-   - Comprehensive tax form with all relevant deductions
-   - Side-by-side regime comparison
-   - Actionable tax optimization recommendations
-
----
-
-## 📂 Project Structure
+## Project Structure
 
 ```
-AI_Money_Mentor/
-├── src/
-│   ├── components/
-│   │   ├── Navbar.jsx              # Top navigation with links to all tools
-│   │   └── ProgressBar.jsx         # Step indicator for multi-step forms
-│   │
-│   ├── pages/
-│   │   ├── Landing.jsx             # Home page with hero section
-│   │   ├── Quiz.jsx                # 12-question financial assessment
-│   │   ├── Results.jsx             # Quiz results + AI analysis dashboard
-│   │   ├── FirePlanner.jsx         # FIRE input form
-│   │   ├── FireResults.jsx         # FIRE roadmap and timeline
-│   │   ├── TaxWizard.jsx           # Tax calculation form
-│   │   └── TaxResults.jsx          # Tax regime comparison results
-│   │
-│   ├── lib/
-│   │   └── openai.js               # AI integration & API calls
-│   │       ├── analyzeFinanceHealth()
-│   │       ├── generateFirePlan()
-│   │       └── calculateTax()
-│   │
-│   ├── assets/
-│   │   ├── hero.png                # Hero section image
-│   │   ├── vite.svg
-│   │   └── react.svg
-│   │
-│   ├── App.jsx                     # Route definitions (7 main routes)
-│   ├── App.css                     # Global component styles
-│   ├── main.jsx                    # React entry point
-│   ├── index.css                   # Base Tailwind CSS styles
-│   └── ...
-│
-├── public/
-│   ├── favicon.svg                 # Website favicon
-│   └── icons.svg                   # Icon assets
-│
-├── package.json                    # Dependencies & scripts
-├── vite.config.js                  # Vite + React configuration
-├── eslint.config.js                # ESLint rules
-├── index.html                      # HTML entry point
-└── README.md                       # This file
+src/
+├── components/       # Navbar, ProgressBar
+├── pages/            # Landing, Quiz, Results, FirePlanner, FireResults, TaxWizard, TaxResults
+├── lib/
+│   └── openai.js     # analyzeFinanceHealth(), generateFirePlan(), calculateTax()
+└── App.jsx           # Routes
 ```
 
 ---
 
-## 🔌 API Integration
+## Known Limitations
 
-### **OpenRouter.ai Configuration**
-
-The app uses **OpenRouter.ai** as a browser-friendly proxy to OpenAI's API:
-
-- **Endpoint**: `https://openrouter.ai/api/v1`
-- **Model**: `gpt-4o-mini` (cost-effective, high performance)
-- **Auth**: Bearer token from `VITE_OPENAI_API_KEY` environment variable
-- **Format**: JSON mode enforced for structured responses
-
-### **Three AI-Powered Workflows**
-
-#### **1. Financial Health Analysis** (`analyzeFinanceHealth()`)
-Analyzes user's quiz answers and generates comprehensive financial health assessment.
-
-**Input**:
-```javascript
-{
-  answers: [Array of 12 user responses],
-  userData: { name, age, annualIncome }
-}
-```
-
-**Output**:
-```javascript
-{
-  scores: {
-    emergencyPreparedness: 65,
-    insuranceCoverage: 45,
-    investmentDiversification: 72,
-    debtHealth: 80,
-    taxEfficiency: 55,
-    retirementReadiness: 38
-  },
-  overallScore: 59,
-  grade: "C",
-  recommendations: [
-    "Build emergency fund to 6 months of expenses",
-    "Review insurance coverage for gaps",
-    ...
-  ]
-}
-```
-
-#### **2. FIRE Planning** (`generateFirePlan()`)
-Creates detailed financial independence roadmap with timeline projections.
-
-**Input**:
-```javascript
-{
-  currentAge: 28,
-  targetRetirementAge: 45,
-  currentSalary: 800000,
-  monthlyExpenses: 50000,
-  existingInvestments: 2000000,
-  goals: "Financial independence, travel, early retirement"
-}
-```
-
-**Output**:
-```javascript
-{
-  requiredCorpus: 12500000,
-  monthlySip: 45000,
-  assetAllocation: {
-    equities: "60%",
-    debt: "30%",
-    gold: "10%"
-  },
-  timeline: [
-    { year: 1, corpus: 650000, milestones: [...] },
-    ...
-  ],
-  taxMoves: [...],
-  insuranceGaps: [...]
-}
-```
-
-#### **3. Tax Optimization** (`calculateTax()`)
-Compares tax regimes and identifies optimization opportunities.
-
-**Input**:
-```javascript
-{
-  salary: 1000000,
-  hra: 200000,
-  rent: 180000,
-  standardDeduction: 50000,
-  epf: 150000,
-  ppf: 150000,
-  nps: 50000,
-  homeLoanInterest: 250000,
-  medicalPremiums: 50000
-}
-```
-
-**Output**:
-```javascript
-{
-  oldRegime: { taxableIncome: 950000, taxLiability: 145000 },
-  newRegime: { taxableIncome: 1000000, taxLiability: 163000 },
-  recommendation: "Old Regime saves ₹18,000",
-  deductionBreakdown: {...},
-  optimizationTips: [...]
-}
-```
+- Tax calculations are India-specific
+- Results are estimates based on standard assumptions (6% inflation, 12% equity returns)
+- Depends on OpenRouter rate limits
 
 ---
-
-## 📖 Feature Details
-
-### **🏥 Money Health Score Quiz**
-
-**Dimension Scoring Logic**:
-- **Emergency Preparedness** (0-100): Liquid savings vs monthly expenses ratio
-- **Insurance Coverage** (0-100): Life, health, and disability insurance adequacy
-- **Investment Diversification** (0-100): Portfolio spread across assets, sectors, instruments
-- **Debt Health** (0-100): Debt-to-income ratio, interest rates, repayment schedule
-- **Tax Efficiency** (0-100): Deductions utilization, investment in tax-saving tools
-- **Retirement Readiness** (0-100): Retirement corpus vs target, SIP progress, pension planning
-
-**Grade System**:
-| Score Range | Grade | Interpretation |
-|-------------|-------|-----------------|
-| 85-100 | A | Excellent financial health |
-| 70-84 | B | Good, with some areas to improve |
-| 55-69 | C | Fair, needs attention in multiple areas |
-| 0-54 | D | Poor, urgent action required |
-
-### **🎯 FIRE Planner**
-
-**Calculations Include**:
-- Inflation-adjusted future value of corpus needed
-- Monthly/annual SIP requirements to reach target
-- Phase-based timeline (early stage, growth, accumulation, pre-retirement)
-- Asset allocation based on time horizon and risk profile
-- Insurance gap analysis
-- Tax-saving strategy recommendations
-
-**Assumptions Used**:
-- Inflation: 6% per annum
-- Expected Return (Equities): 12% p.a.
-- Expected Return (Debt): 7% p.a.
-- Tax Rate: Marginal applicable
-
-### **💵 Tax Wizard**
-
-**Covered Sections**:
-- Salary structure (basic, HRA, DA, allowances)
-- Standard deduction (Old Regime: ₹50,000)
-- Section 80C: EPF, ELSS, LIC, Tuition fees
-- Section 80CCC: Pension contributions
-- Section 80CCD: NPS voluntary contributions
-- Section 80D: Medical insurance premiums
-- Section 24(b): Home loan interest
-- Section 80E: Education loan interest
-
-**Regime Comparison**:
-- Old Regime: Maximum deductions, complex calculations
-- New Regime: Lower rates, limited deductions, simpler calculation
-
----
-
-## 🎨 UI/UX Components
-
-### **Core Components**
-
-#### **Navbar** (`components/Navbar.jsx`)
-- Fixed top navigation with smooth transitions
-- Quick access buttons: Health Quiz, FIRE Planner, Tax Wizard
-- Responsive design for mobile and desktop
-- Animation effects on scroll and hover
-
-#### **ProgressBar** (`components/ProgressBar.jsx`)
-- Shows current step and total steps in multi-page forms
-- Percentage complete indicator
-- Visual feedback for form progression
-- Smooth animated transitions
-
-### **Page Layouts**
-
-#### **Landing** (`pages/Landing.jsx`)
-- Hero section with value proposition
-- Key statistics and pain points
-- Feature overview cards
-- Call-to-action buttons
-- Responsive grid layout
-
-#### **Quiz** (`pages/Quiz.jsx`)
-- Multi-page questionnaire (12 questions across 6 sections)
-- Progress tracking with ProgressBar
-- Animated question transitions
-- Radio button and dropdown inputs
-- Next/Previous navigation
-
-#### **Results** (`pages/Results.jsx`)
-- Radar chart visualization of 6 dimensions
-- Overall score and grade display
-- Detailed recommendations per dimension
-- Loading state with spinner
-- Error handling and retry logic
-
-#### **FIRE Planner** (`pages/FirePlanner.jsx`)
-- Multi-input form for retirement parameters
-- Age, income, expense, goal inputs
-- Form validation with error messages
-- Loading state during API call
-- Clear and intuitive layout
-
-#### **FIRE Results** (`pages/FireResults.jsx`)
-- Timeline roadmap visualization
-- Phase-based breakdown (early, growth, accumulation, pre-retirement)
-- Key metrics card layout
-- Asset allocation breakdown
-- Tax and insurance recommendations
-- Action items and next steps
-
-#### **Tax Wizard** (`pages/TaxWizard.jsx`)
-- Comprehensive form with multiple sections
-- Salary component inputs
-- Deduction category sections
-- Dynamic field visibility based on user selections
-- Form validation
-- Clear calculation methodology
-
-#### **Tax Results** (`pages/TaxResults.jsx`)
-- Side-by-side regime comparison
-- Tax liability visualization
-- Deduction breakdown table
-- Savings recommendation with highlight
-- Error boundary for safety
-- Tax optimization tips
-
----
-
-## ⚙️ Configuration
-
-### **Environment Variables**
-Create `.env.local` in project root:
-
-```env
-# OpenRouter API Configuration
-VITE_OPENAI_API_KEY=your_api_key_here
-VITE_API_URL=https://openrouter.ai/api/v1
-
-# Optional: Analytics, Logging, etc.
-VITE_ENV=development
-```
-
-### **Vite Configuration** (`vite.config.js`)
-```javascript
-export default defineConfig({
-  plugins: [react(), tailwindPlugin()],
-  // Additional Vite config options
-})
-```
-
-### **Browser Support**
-- Chrome/Edge 90+
-- Firefox 88+
-- Safari 14+
-- Mobile browsers (iOS Safari 14+, Chrome Android)
-
-### **Performance Optimization**
-- Code splitting for pages
-- Lazy loading of routes
-- Minified CSS with Tailwind PurgeCSS
-- Optimized images in public/assets
-- API call debouncing
-
----
-
-## 🤝 Contributing
-
-We welcome contributions! To help improve AI Money Mentor:
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature`
-3. Make your changes and test thoroughly
-4. Commit with clear messages: `git commit -m "Add feature: description"`
-5. Push to your branch: `git push origin feature/your-feature`
-6. Open a Pull Request with detailed description
-
-### **Code Style Guide**
-- Follow ESLint rules (run `npm run lint`)
-- Use functional components and hooks
-- Write clear, self-documenting code
-- Add comments for complex logic
-- Test cross-browser compatibility
-
----
-
-## 📊 Key Metrics & Statistics
-
-- **Total Questions**: 12 (6 dimensions × 2 questions each)
-- **Scoring Dimensions**: 6 (each 0-100)
-- **AI Models Used**: GPT-4 Mini (OpenRouter)
-- **Response Time**: <5 seconds typical for AI analysis
-- **API Calls**: Up to 3 per user journey (Quiz, FIRE, Tax)
-- **Page Routes**: 7 main routes + subroutes
-- **Reusable Components**: 2 (Navbar, ProgressBar)
-
----
-
-## 🚨 Known Limitations & Future Enhancements
-
-### **Current Limitations**
-- API calls depend on OpenRouter rate limits
-- Results are estimates based on assumptions
-- Tax calculations specific to India (FY 2025-26)
-- Mobile responsiveness still being optimized
-
-### **Planned Enhancements**
-- User account creation and result history
-- PDF download for reports
-- Real portfolio integration
-- More AI models and analysis options
-- Mobile app version
-- Multi-language support (Hindi, Tamil, etc.)
-- Advanced charting and visualizations
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** - see LICENSE file for details.
-
----
-
-## 🙏 Acknowledgments
-
-- Built with [React](https://react.dev) and [Vite](https://vitejs.dev)
-- AI powered by [OpenRouter.ai](https://openrouter.ai) and [OpenAI](https://openai.com)
-- Icons by [Lucide React](https://lucide.dev)
-- UI framework: [Tailwind CSS](https://tailwindcss.com)
-- Animations: [Framer Motion](https://www.framer.com/motion)
-- Charts: [Recharts](https://recharts.org)
-
----
-
-## 📞 Support & Contact
-
-- **Issues**: Open an issue on [GitHub](https://github.com/Harine77/AI_Money_Mentor/issues)
-- **Discussions**: Start a discussion on GitHub
-- **Email**: [Your Email Here]
-- **Twitter**: [@YourHandle]
-
----
-
-## 🎯 Hackathon Note
 
 This project was developed for the **Economic Times AI Hackathon** with a focus on leveraging AI to solve real financial problems for Indian investors.
-
----
-
-**Made with ❤️ by the AI Money Mentor Team**
-
-*Last Updated: March 29, 2026*
